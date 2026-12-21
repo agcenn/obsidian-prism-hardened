@@ -31,6 +31,13 @@ Multi-theme cover gallery · Classic & Borealis flagship themes · Codex-grade c
 
 </div>
 
+> **Unofficial Hardened-Default Fork / 非官方低风险默认配置分支说明**
+>
+> This fork ([`agcenn/obsidian-prism-hardened`](https://github.com/agcenn/obsidian-prism-hardened)) is an **unofficial derivative** of [**Obsidian Prism `v1.1.1`**](https://github.com/RMvdesi/obsidian-prism) by **RMvdesi**, redistributed under the original [**GPL-3.0-only**](./LICENSE) license with all original copyright and [**NOTICE**](./NOTICE) attributions preserved.
+> Modified on **2026-12-21** (`src/config/schema.cjs` — `createFreshInstallConfig()` only) to tighten 6 fresh-install defaults (disabling telemetry, passive-only quota fallback, disabling theme auto-update, CDP relaunch prompt, background storage guard, and downloadable DLC catalog fetches). This fork is **not endorsed by the upstream author or any host vendor** and makes no guarantee regarding upstream terms or platform enforcement.
+>
+> 完整中文改动清单、已知边界与自检说明请见：[**`docs/HARDENING_NOTES.md`**](./docs/HARDENING_NOTES.md)。
+
 > **Non-Affiliation & Trademark Disclaimer**
 >
 > **Obsidian Prism is an independent open-source project and is not affiliated with or endorsed by Google LLC.**
